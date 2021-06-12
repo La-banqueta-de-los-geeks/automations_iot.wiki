@@ -5,7 +5,7 @@ El proyecto automatitions iot nacio del interes de la administración de disposi
 
 # Submodules
 
-## IOT Administration
+### IOT Administration
 Es el core de todo proyecto, es el backed desarrollado con ruby on rails que administra usuarios, dispositivos, opciones entre otras tablas. Este proyecto requiere el uso de redis para realizar la comunicación.
 
 ### IOT Frontend
